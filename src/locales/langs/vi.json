@@ -1,0 +1,434 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "back": "Quay lại",
+    "home": "Trang chủ",
+    "contact": "Liên hệ",
+    "phone": "Điện thoại",
+    "email": "Email",
+    "address": "Địa chỉ",
+    "company": "Công ty",
+    "services": "Dịch vụ",
+    "about": "Giới thiệu",
+    "portfolio": "Portfolio",
+    "projects": "Dự án",
+    "name": "Họ và tên",
+    "message": "Tin nhắn",
+    "send": "Gửi",
+    "submit": "Gửi yêu cầu",
+    "learnMore": "Tìm hiểu thêm",
+    "getStarted": "Bắt đầu ngay",
+    "contactNow": "Liên hệ ngay",
+    "viewMore": "Xem thêm",
+    "readMore": "Đọc thêm"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "services": "Dịch vụ",
+    "portfolio": "Portfolio",
+    "contact": "Liên hệ",
+    "contactNow": "Liên hệ ngay"
+  },
+  "hero": {
+    "title": "Transforming Ideas Into Digital Excellence",
+    "subtitle": "Giải pháp công nghệ tiên tiến cho doanh nghiệp hiện đại",
+    "description": "Chúng tôi chuyên phát triển các giải pháp công nghệ tùy chỉnh giúp doanh nghiệp tăng trưởng và thành công trong kỷ nguyên số.",
+    "getStarted": "Bắt đầu dự án",
+    "viewPortfolio": "Xem portfolio",
+    "features": {
+      "fast": "Phát triển nhanh chóng",
+      "modern": "Công nghệ hiện đại",
+      "support": "Hỗ trợ 24/7",
+      "scalable": "Giải pháp mở rộng"
+    }
+  },
+  "stats": {
+    "projects": "Dự án",
+    "clients": "Khách hàng",
+    "years": "Năm kinh nghiệm",
+    "team": "Thành viên"
+  },
+  "about": {
+    "title": "Đối tác công nghệ đáng tin cậy",
+    "subtitle": "Câu chuyện của Epsilon",
+    "description": "Với hơn 8 năm kinh nghiệm, chúng tôi đã giúp hàng trăm doanh nghiệp chuyển đổi số thành công.",
+    "whyChoose": "Chuyên môn của chúng tôi",
+    "experience": "8+ năm kinh nghiệm",
+    "quality": "Chất lượng đảm bảo",
+    "support": "Hỗ trợ 24/7",
+    "technology": "Công nghệ tiên tiến",
+    "journey": "Hành trình phát triển",
+    "milestones": "Những cột mốc quan trọng trong quá trình xây dựng và phát triển Epsilon",
+    "coreValues": "Giá trị cốt lõi",
+    "valuesDescription": "Những giá trị định hướng mọi hoạt động và quyết định của chúng tôi",
+    "leadership": "Đội ngũ lãnh đạo",
+    "teamDescription": "Đội ngũ chuyên gia giàu kinh nghiệm dẫn dắt Epsilon",
+    "heroTitle": "Câu chuyện của Epsilon",
+    "heroDescription": "Từ một startup nhỏ đến đối tác công nghệ đáng tin cậy của hàng trăm doanh nghiệp. Hành trình 8 năm xây dựng và phát triển những giải pháp công nghệ tạo ra giá trị thực.",
+    "timelineTitle": "Hành trình phát triển",
+    "valuesTitle": "Giá trị cốt lõi",
+    "teamTitle": "Đội ngũ lãnh đạo",
+    "features": {
+      "experience": {
+        "title": "Kinh nghiệm 8+ năm",
+        "description": "Đội ngũ với hơn 8 năm kinh nghiệm trong phát triển phần mềm"
+      },
+      "technology": {
+        "title": "Công nghệ tiên tiến",
+        "description": "Sử dụng các công nghệ và framework mới nhất trong ngành"
+      },
+      "support": {
+        "title": "Hỗ trợ 24/7",
+        "description": "Đội ngũ hỗ trợ luôn sẵn sàng giải quyết mọi vấn đề"
+      },
+      "security": {
+        "title": "Bảo mật cao",
+        "description": "Tuân thủ các tiêu chuẩn bảo mật quốc tế và best practices"
+      }
+    },
+    "skills": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "mobile": "Mobile Development",
+      "cloud": "Cloud & DevOps"
+    },
+    "team": {
+      "ceo": {
+        "name": "Nguyễn Văn A",
+        "role": "CEO & Founder",
+        "experience": "10+ năm",
+        "skill1": "Leadership",
+        "skill2": "Strategy",
+        "skill3": "Business Development"
+      },
+      "cto": {
+        "name": "Trần Thị B",
+        "role": "CTO",
+        "experience": "8+ năm",
+        "skill1": "System Architecture",
+        "skill2": "Cloud Computing",
+        "skill3": "DevOps"
+      },
+      "lead": {
+        "name": "Lê Văn C",
+        "role": "Lead Developer",
+        "experience": "6+ năm",
+        "skill1": "React",
+        "skill2": "Node.js",
+        "skill3": "Database Design"
+      },
+      "designer": {
+        "name": "Phạm Thị D",
+        "role": "UI/UX Designer",
+        "experience": "5+ năm",
+        "skill1": "Design Systems",
+        "skill2": "User Research",
+        "skill3": "Prototyping"
+      }
+    },
+    "milestones": {
+      "2016": {
+        "title": "Thành lập công ty",
+        "description": "Epsilon được thành lập với 3 thành viên sáng lập và tầm nhìn tạo ra những sản phẩm công nghệ chất lượng."
+      },
+      "2018": {
+        "title": "Mở rộng đội ngũ",
+        "description": "Phát triển đội ngũ lên 10+ người và hoàn thành 50+ dự án cho khách hàng trong nước."
+      },
+      "2020": {
+        "title": "Chuyển đổi số",
+        "description": "Đầu tư mạnh vào AI, Machine Learning và Cloud Computing. Ra mắt các sản phẩm SaaS."
+      },
+      "2022": {
+        "title": "Quốc tế hóa",
+        "description": "Mở rộng ra thị trường quốc tế với khách hàng tại Singapore, Malaysia và Nhật Bản."
+      },
+      "2024": {
+        "title": "Hiện tại",
+        "description": "25+ nhân viên, 500+ dự án hoàn thành, đối tác công nghệ đáng tin cậy cho nhiều doanh nghiệp."
+      }
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovation",
+        "description": "Luôn đi đầu trong việc áp dụng công nghệ mới nhất"
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "Cam kết chất lượng cao trong mọi sản phẩm và dịch vụ"
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "description": "Làm việc nhóm hiệu quả và tôn trọng lẫn nhau"
+      },
+      "customer": {
+        "title": "Customer First",
+        "description": "Đặt khách hàng làm trung tâm của mọi quyết định"
+      }
+    }
+  },
+  "services": {
+    "title": "Dịch vụ công nghệ toàn diện",
+    "subtitle": "Giải pháp công nghệ toàn diện",
+    "description": "Từ ý tưởng đến sản phẩm hoàn thiện, chúng tôi đồng hành cùng bạn trong mọi bước của hành trình số hóa.",
+    "webDev": "Web Development",
+    "mobileDev": "Mobile App Development",
+    "cloudSolutions": "Cloud Solutions",
+    "aiMl": "AI & Machine Learning",
+    "ecommerce": "E-commerce Platform",
+    "consulting": "Technology Consulting",
+    "technologies": "Công nghệ sử dụng",
+    "keyFeatures": "Tính năng chính",
+    "getQuote": "Nhận báo giá",
+    "freeConsult": "Liên hệ tư vấn miễn phí",
+    "readyToStart": "Không tìm thấy dịch vụ phù hợp?",
+    "contactDescription": "Chúng tôi luôn sẵn sàng thảo luận về nhu cầu đặc biệt của bạn và tạo ra giải pháp tùy chỉnh.",
+    "pageTitle": "Dịch vụ của chúng tôi",
+    "pageDescription": "Giải pháp công nghệ toàn diện từ ý tưởng đến sản phẩm hoàn thiện. Chúng tôi đồng hành cùng bạn trong mọi bước của hành trình số hóa.",
+    "items": {
+      "web": {
+        "title": "Web Development",
+        "description": "Phát triển website hiện đại với React, Next.js và các công nghệ tiên tiến nhất.",
+        "feature1": "Responsive Design",
+        "feature2": "SEO Optimized",
+        "feature3": "Fast Loading",
+        "feature4": "Modern UI/UX"
+      },
+      "mobile": {
+        "title": "Mobile Apps",
+        "description": "Ứng dụng di động đa nền tảng với React Native và Flutter.",
+        "feature1": "Cross Platform",
+        "feature2": "Native Performance",
+        "feature3": "Push Notifications",
+        "feature4": "Offline Support"
+      },
+      "cloud": {
+        "title": "Cloud Solutions",
+        "description": "Giải pháp cloud computing với AWS, Azure và Google Cloud Platform.",
+        "feature1": "Auto Scaling",
+        "feature2": "High Availability",
+        "feature3": "Cost Optimization",
+        "feature4": "Security First"
+      },
+      "ai": {
+        "title": "AI & Machine Learning",
+        "description": "Tích hợp AI và ML để tự động hóa và tối ưu hóa quy trình kinh doanh.",
+        "feature1": "Data Analysis",
+        "feature2": "Predictive Models",
+        "feature3": "Automation",
+        "feature4": "Real-time Processing"
+      },
+      "ecommerce": {
+        "title": "E-commerce",
+        "description": "Xây dựng nền tảng thương mại điện tử hoàn chỉnh và bảo mật.",
+        "feature1": "Payment Gateway",
+        "feature2": "Inventory Management",
+        "feature3": "Order Tracking",
+        "feature4": "Multi-vendor"
+      },
+      "consulting": {
+        "title": "Consulting",
+        "description": "Tư vấn chiến lược công nghệ và chuyển đổi số cho doanh nghiệp.",
+        "feature1": "Digital Strategy",
+        "feature2": "Tech Audit",
+        "feature3": "Process Optimization",
+        "feature4": "Training"
+      }
+    }
+  },
+  "contact": {
+    "title": "Liên hệ với chúng tôi",
+    "subtitle": "Sẵn sàng biến ý tưởng thành hiện thực? Hãy để chúng tôi tư vấn và đồng hành cùng bạn trong hành trình số hóa.",
+    "description": "Sẵn sàng biến ý tưởng thành hiện thực? Hãy để chúng tôi tư vấn và đồng hành cùng bạn trong hành trình số hóa.",
+    "formDescription": "Điền thông tin chi tiết để chúng tôi có thể tư vấn phù hợp nhất cho dự án của bạn. Đội ngũ chuyên gia sẽ liên hệ trong vòng 24 giờ.",
+    "office": "Văn phòng chính",
+    "quickContact": "Liên hệ nhanh",
+    "techSupport": "Hỗ trợ kỹ thuật",
+    "socialMedia": "Mạng xã hội",
+    "consultForm": "Gửi yêu cầu tư vấn",
+    "fullName": "Họ và tên",
+    "phoneNumber": "Số điện thoại",
+    "companyOrg": "Công ty/Tổ chức",
+    "serviceInterest": "Dịch vụ quan tâm *",
+    "budget": "Ngân sách dự kiến",
+    "timeline": "Thời gian mong muốn",
+    "projectDetails": "Mô tả chi tiết dự án",
+    "submitRequest": "Gửi yêu cầu tư vấn",
+    "privacyPolicy": "Chính sách bảo mật",
+    "visitOffice": "Ghé thăm văn phòng",
+    "officeMap": "Bản đồ văn phòng",
+    "freeConsultation": "Tư vấn miễn phí",
+    "responseWithin24h": "Phản hồi trong 24h",
+    "detailedQuote": "Báo giá chi tiết",
+    "name": "Họ và tên *",
+    "email": "Email *",
+    "phone": "Số điện thoại *",
+    "company": "Công ty/Tổ chức",
+    "estimatedBudget": "Ngân sách dự kiến",
+    "timelinePlaceholder": "VD: Hoàn thành trong 3 tháng",
+    "projectDescription": "Mô tả chi tiết dự án *",
+    "projectDescriptionPlaceholder": "Vui lòng mô tả chi tiết về dự án, yêu cầu cụ thể...",
+    "sendRequest": "Gửi yêu cầu tư vấn",
+    "privacyNotice": "Bằng cách gửi form này, bạn đồng ý với",
+    "officeAddress": "123 Đường ABC, Quận 9, TP.HCM",
+    "viewOnGoogleMaps": "Xem trên Google Maps",
+    "startProject": "Bắt đầu dự án của bạn",
+    "projectDetails": "Điền thông tin chi tiết để chúng tôi có thể tư vấn phù hợp nhất cho dự án của bạn. Đội ngũ chuyên gia sẽ liên hệ trong vòng 24 giờ.",
+    "whyChooseEpsilon": "Tại sao chọn Epsilon?",
+    "requestConsultation": "Gửi yêu cầu tư vấn",
+    "info": {
+      "office": {
+        "title": "Văn phòng chính",
+        "description": "Tòa nhà FPT, Quận 9, TP.HCM",
+        "address": "Địa chỉ: 123 Đường ABC, Quận 9, TP.HCM",
+        "hours": "Giờ làm việc: 8:00 - 17:30 (T2-T6)",
+        "parking": "Parking: Miễn phí cho khách hàng"
+      },
+      "phone": {
+        "title": "Liên hệ nhanh",
+        "description": "Gọi hoặc nhắn tin cho chúng tôi",
+        "hotline": "Hotline: +84 123 456 789",
+        "email": "Email: hello@epsilon.tech",
+        "social": "Zalo/WhatsApp: +84 987 654 321"
+      },
+      "support": {
+        "title": "Hỗ trợ kỹ thuật",
+        "description": "Hỗ trợ 24/7 cho khách hàng",
+        "email": "Support: support@epsilon.tech",
+        "emergency": "Emergency: +84 911 111 111",
+        "remote": "Remote Support: TeamViewer/AnyDesk"
+      },
+      "social": {
+        "title": "Mạng xã hội",
+        "description": "Kết nối với chúng tôi",
+        "linkedin": "LinkedIn: Epsilon Technology",
+        "facebook": "Facebook: @EpsilonTech",
+        "github": "GitHub: @epsilon-solutions"
+      }
+    },
+    "services": {
+      "web": "Web Development",
+      "mobile": "Mobile App Development",
+      "cloud": "Cloud Solutions",
+      "ai": "AI & Machine Learning",
+      "ecommerce": "E-commerce Platform",
+      "consulting": "Technology Consulting",
+      "devops": "DevOps & Infrastructure",
+      "design": "UI/UX Design",
+      "other": "Khác"
+    },
+    "budget": {
+      "under50": "Dưới 50 triệu",
+      "50to100": "50 - 100 triệu",
+      "100to300": "100 - 300 triệu",
+      "300to500": "300 - 500 triệu",
+      "over500": "Trên 500 triệu",
+      "undecided": "Chưa xác định"
+    }
+  },
+  "projects": {
+    "title": "Portfolio dự án",
+    "subtitle": "Danh mục dự án",
+    "description": "Khám phá những dự án đột phá mà chúng tôi đã thực hiện, từ web applications đến AI solutions và mobile apps.",
+    "pageTitle": "Portfolio dự án",
+    "pageDescription": "Khám phá những dự án đột phá mà chúng tôi đã thực hiện, từ web applications đến AI solutions và mobile apps.",
+    "categoriesTitle": "Danh mục dự án",
+    "categories": {
+      "all": "Tất cả",
+      "web": "Web Development",
+      "mobile": "Mobile Apps",
+      "ecommerce": "E-commerce",
+      "ai": "AI/ML",
+      "cloud": "Cloud Solutions"
+    },
+    "stats": {
+      "completed": "500+ Dự án hoàn thành",
+      "clients": "200+ Khách hàng hài lòng",
+      "experience": "8+ Năm kinh nghiệm"
+    },
+    "completedProjects": "Dự án hoàn thành",
+    "happyClients": "Khách hàng hài lòng",
+    "yearsExperience": "Năm kinh nghiệm",
+    "viewDetails": "Chi tiết",
+    "viewDemo": "Demo",
+    "noProjects": "Không tìm thấy dự án nào trong danh mục này",
+    "haveProject": "Có dự án trong đầu?",
+    "projectDescription": "Hãy để chúng tôi biến ý tưởng của bạn thành hiện thực. Liên hệ ngay để được tư vấn và báo giá chi tiết.",
+    "startProject": "Bắt đầu dự án",
+    "downloadBrochure": "Tải brochure"
+  },
+  "footer": {
+    "company": "Epsilon Technology Solutions",
+    "description": "Đối tác công nghệ đáng tin cậy cho doanh nghiệp hiện đại",
+    "quickLinks": "Liên kết nhanh",
+    "services": "Dịch vụ",
+    "contactInfo": "Thông tin liên hệ",
+    "followUs": "Theo dõi chúng tôi",
+    "copyright": "© 2024 Epsilon Technology Solutions. Tất cả quyền được bảo lưu."
+  },
+  "errors": {
+    "403": {
+      "title": "403 Forbidden",
+      "message": "Bạn không có quyền truy cập trang này",
+      "description": "Xin lỗi, bạn không được phép truy cập vào trang này. Vui lòng liên hệ quản trị viên nếu bạn nghĩ đây là lỗi."
+    },
+    "404": {
+      "title": "404 - Không tìm thấy trang",
+      "message": "Trang bạn đang tìm kiếm không tồn tại",
+      "description": "Trang bạn đang tìm kiếm có thể đã bị xóa, đổi tên hoặc tạm thời không khả dụng."
+    },
+    "500": {
+      "title": "500 - Lỗi máy chủ",
+      "message": "Đã xảy ra lỗi máy chủ nội bộ",
+      "description": "Chúng tôi đang gặp sự cố kỹ thuật. Vui lòng thử lại sau ít phút."
+    },
+    "goHome": "Về trang chủ",
+    "tryAgain": "Thử lại"
+  },
+  "portfolio": {
+    "loading": {
+      "messages": [
+        "Khởi tạo hệ thống...",
+        "Tải modules...",
+        "Kết nối database...",
+        "Cấu hình môi trường...",
+        "Sẵn sàng!"
+      ]
+    },
+    "nav": {
+      "home": "Trang chủ",
+      "about": "Giới thiệu",
+      "projects": "Dự án",
+      "experience": "Kinh nghiệm",
+      "contact": "Liên hệ"
+    },
+    "stats": {
+      "uptime": "Uptime",
+      "performance": "Performance",
+      "security": "Security",
+      "response": "Response Time"
+    },
+    "terminal": {
+      "welcome": "Chào mừng đến với Epsilon Terminal v2.0",
+      "help_command": "Gõ 'help' để xem danh sách lệnh",
+      "commands": {
+        "help": "Hiển thị danh sách lệnh có sẵn",
+        "clear": "Xóa màn hình terminal",
+        "about": "Hiển thị thông tin về Epsilon",
+        "skills": "Hiển thị kỹ năng và công nghệ",
+        "contact": "Hiển thị thông tin liên hệ",
+        "projects": "Hiển thị danh sách dự án",
+        "status": "Hiển thị trạng thái hệ thống"
+      },
+      "responses": {
+        "about": "Epsilon Technology Solutions\\nThành lập: 2016\\nChuyên môn: Full-stack Development, AI/ML, Cloud Solutions\\nĐội ngũ: 25+ chuyên gia\\nKhách hàng: 200+ doanh nghiệp",
+        "skills": "Công nghệ chính:\\n• Frontend: React, Next.js, TypeScript\\n• Backend: Node.js, Python, Java\\n• Database: PostgreSQL, MongoDB, Redis\\n• Cloud: AWS, Azure, Google Cloud\\n• AI/ML: TensorFlow, PyTorch",
+        "contact": "Thông tin liên hệ:\\nEmail: hello@epsilon.tech\\nPhone: +84 123 456 789\\nAddress: 123 ABC Street, District 9, HCMC\\nWebsite: https://epsilon.tech",
+        "projects": "Dự án nổi bật:\\n• EcoMart - E-commerce Platform (2024)\\n• SmartHealth - Healthcare App (2023)\\n• CloudOps - DevOps Platform (2023)\\n• AI Vision - Computer Vision (2022)",
+        "status": "Trạng thái hệ thống:\\n✓ Server: Online\\n✓ Database: Connected\\n✓ API: Responsive\\n✓ Security: Active",
+        "command_not_found": "Lệnh không tồn tại:"
+      }
+    }
+  }
+}

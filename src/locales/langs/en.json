@@ -1,0 +1,434 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "back": "Back",
+    "home": "Home",
+    "contact": "Contact",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "company": "Company",
+    "services": "Services",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "projects": "Projects",
+    "name": "Name",
+    "message": "Message",
+    "send": "Send",
+    "submit": "Submit",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contactNow": "Contact Now",
+    "viewMore": "View More",
+    "readMore": "Read More"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "contact": "Contact",
+    "contactNow": "Contact Now"
+  },
+  "hero": {
+    "title": "Transforming Ideas Into Digital Excellence",
+    "subtitle": "Advanced technology solutions for modern businesses",
+    "description": "We specialize in developing custom technology solutions that help businesses grow and succeed in the digital age.",
+    "getStarted": "Start Project",
+    "viewPortfolio": "View Portfolio",
+    "features": {
+      "fast": "Lightning Fast Development",
+      "modern": "Modern Technologies",
+      "support": "24/7 Support",
+      "scalable": "Scalable Solutions"
+    }
+  },
+  "stats": {
+    "projects": "Projects",
+    "clients": "Clients",
+    "years": "Years Experience",
+    "team": "Team Members"
+  },
+  "about": {
+    "title": "Trusted technology partner",
+    "subtitle": "Epsilon's Story",
+    "description": "With over 8 years of experience, we have helped hundreds of businesses successfully transform digitally.",
+    "whyChoose": "Our Expertise",
+    "experience": "8+ years experience",
+    "quality": "Quality assurance",
+    "support": "24/7 support",
+    "technology": "Advanced technology",
+    "journey": "Development Journey",
+    "milestones": "Important milestones in Epsilon's development and growth process",
+    "coreValues": "Core Values",
+    "valuesDescription": "Values that guide all our activities and decisions",
+    "leadership": "Leadership Team",
+    "teamDescription": "Experienced team of experts leading Epsilon",
+    "heroTitle": "Epsilon's Story",
+    "heroDescription": "From a small startup to a trusted technology partner for hundreds of businesses. An 8-year journey of building and developing technology solutions that create real value.",
+    "timelineTitle": "Development Journey",
+    "valuesTitle": "Core Values",
+    "teamTitle": "Leadership Team",
+    "features": {
+      "experience": {
+        "title": "8+ Years Experience",
+        "description": "Team with over 8 years of experience in software development"
+      },
+      "technology": {
+        "title": "Advanced Technology",
+        "description": "Using the latest technologies and frameworks in the industry"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Support team always ready to solve any problems"
+      },
+      "security": {
+        "title": "High Security",
+        "description": "Complying with international security standards and best practices"
+      }
+    },
+    "skills": {
+      "frontend": "Frontend Development",
+      "backend": "Backend Development",
+      "mobile": "Mobile Development",
+      "cloud": "Cloud & DevOps"
+    },
+    "team": {
+      "ceo": {
+        "name": "John Smith",
+        "role": "CEO & Founder",
+        "experience": "10+ years",
+        "skill1": "Leadership",
+        "skill2": "Strategy",
+        "skill3": "Business Development"
+      },
+      "cto": {
+        "name": "Jane Doe",
+        "role": "CTO",
+        "experience": "8+ years",
+        "skill1": "System Architecture",
+        "skill2": "Cloud Computing",
+        "skill3": "DevOps"
+      },
+      "lead": {
+        "name": "Mike Johnson",
+        "role": "Lead Developer",
+        "experience": "6+ years",
+        "skill1": "React",
+        "skill2": "Node.js",
+        "skill3": "Database Design"
+      },
+      "designer": {
+        "name": "Sarah Wilson",
+        "role": "UI/UX Designer",
+        "experience": "5+ years",
+        "skill1": "Design Systems",
+        "skill2": "User Research",
+        "skill3": "Prototyping"
+      }
+    },
+    "milestones": {
+      "2016": {
+        "title": "Company Founded",
+        "description": "Epsilon was founded with 3 founding members and a vision to create quality technology products."
+      },
+      "2018": {
+        "title": "Team Expansion",
+        "description": "Grew the team to 10+ people and completed 50+ projects for domestic clients."
+      },
+      "2020": {
+        "title": "Digital Transformation",
+        "description": "Heavy investment in AI, Machine Learning and Cloud Computing. Launched SaaS products."
+      },
+      "2022": {
+        "title": "Internationalization",
+        "description": "Expanded to international markets with clients in Singapore, Malaysia and Japan."
+      },
+      "2024": {
+        "title": "Present",
+        "description": "25+ employees, 500+ completed projects, trusted technology partner for many businesses."
+      }
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovation",
+        "description": "Always leading in applying the latest technologies"
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "Committed to high quality in all products and services"
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "description": "Effective teamwork and mutual respect"
+      },
+      "customer": {
+        "title": "Customer First",
+        "description": "Putting customers at the center of all decisions"
+      }
+    }
+  },
+  "services": {
+    "title": "Comprehensive technology services",
+    "subtitle": "Comprehensive technology solutions",
+    "description": "From idea to finished product, we accompany you in every step of your digital journey.",
+    "webDev": "Web Development",
+    "mobileDev": "Mobile App Development",
+    "cloudSolutions": "Cloud Solutions",
+    "aiMl": "AI & Machine Learning",
+    "ecommerce": "E-commerce Platform",
+    "consulting": "Technology Consulting",
+    "technologies": "Technologies Used",
+    "keyFeatures": "Key Features",
+    "getQuote": "Get Quote",
+    "freeConsult": "Free Consultation Contact",
+    "readyToStart": "Can't find the right service?",
+    "contactDescription": "We are always ready to discuss your special needs and create customized solutions.",
+    "pageTitle": "Our Services",
+    "pageDescription": "Comprehensive technology solutions from idea to finished product. We accompany you in every step of your digital journey.",
+    "items": {
+      "web": {
+        "title": "Web Development",
+        "description": "Develop modern websites with React, Next.js and the most advanced technologies.",
+        "feature1": "Responsive Design",
+        "feature2": "SEO Optimized",
+        "feature3": "Fast Loading",
+        "feature4": "Modern UI/UX"
+      },
+      "mobile": {
+        "title": "Mobile Apps",
+        "description": "Cross-platform mobile applications with React Native and Flutter.",
+        "feature1": "Cross Platform",
+        "feature2": "Native Performance",
+        "feature3": "Push Notifications",
+        "feature4": "Offline Support"
+      },
+      "cloud": {
+        "title": "Cloud Solutions",
+        "description": "Cloud computing solutions with AWS, Azure and Google Cloud Platform.",
+        "feature1": "Auto Scaling",
+        "feature2": "High Availability",
+        "feature3": "Cost Optimization",
+        "feature4": "Security First"
+      },
+      "ai": {
+        "title": "AI & Machine Learning",
+        "description": "Integrate AI and ML to automate and optimize business processes.",
+        "feature1": "Data Analysis",
+        "feature2": "Predictive Models",
+        "feature3": "Automation",
+        "feature4": "Real-time Processing"
+      },
+      "ecommerce": {
+        "title": "E-commerce",
+        "description": "Build complete and secure e-commerce platforms.",
+        "feature1": "Payment Gateway",
+        "feature2": "Inventory Management",
+        "feature3": "Order Tracking",
+        "feature4": "Multi-vendor"
+      },
+      "consulting": {
+        "title": "Consulting",
+        "description": "Technology strategy consulting and digital transformation for businesses.",
+        "feature1": "Digital Strategy",
+        "feature2": "Tech Audit",
+        "feature3": "Process Optimization",
+        "feature4": "Training"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Ready to turn ideas into reality? Let us consult and accompany you on your digital journey.",
+    "description": "Ready to turn ideas into reality? Let us consult and accompany you on your digital journey.",
+    "formDescription": "Fill in detailed information so we can provide the most suitable consultation for your project. Our expert team will contact you within 24 hours.",
+    "office": "Main Office",
+    "quickContact": "Quick Contact",
+    "techSupport": "Technical Support",
+    "socialMedia": "Social Media",
+    "consultForm": "Send consultation request",
+    "fullName": "Full Name",
+    "phoneNumber": "Phone Number",
+    "companyOrg": "Company/Organization",
+    "serviceInterest": "Service of Interest *",
+    "budget": "Expected Budget",
+    "timeline": "Desired Timeline",
+    "projectDetails": "Project Details",
+    "submitRequest": "Submit Consultation Request",
+    "privacyPolicy": "Privacy Policy",
+    "visitOffice": "Visit Our Office",
+    "officeMap": "Office Map",
+    "freeConsultation": "Free consultation",
+    "responseWithin24h": "24h response",
+    "detailedQuote": "Detailed quote",
+    "name": "Full Name *",
+    "email": "Email *",
+    "phone": "Phone Number *",
+    "company": "Company/Organization",
+    "estimatedBudget": "Expected Budget",
+    "timelinePlaceholder": "e.g., Complete within 3 months",
+    "projectDescription": "Detailed Project Description *",
+    "projectDescriptionPlaceholder": "Please describe your project in detail, specific requirements...",
+    "sendRequest": "Send Consultation Request",
+    "privacyNotice": "By submitting this form, you agree to our",
+    "officeAddress": "123 ABC Street, District 9, Ho Chi Minh City",
+    "viewOnGoogleMaps": "View on Google Maps",
+    "startProject": "Start Your Project",
+    "projectDetails": "Fill in detailed information so we can provide the most suitable consultation for your project. Our expert team will contact you within 24 hours.",
+    "whyChooseEpsilon": "Why Choose Epsilon?",
+    "requestConsultation": "Send Consultation Request",
+    "info": {
+      "office": {
+        "title": "Main Office",
+        "description": "FPT Building, District 9, Ho Chi Minh City",
+        "address": "Address: 123 ABC Street, District 9, Ho Chi Minh City",
+        "hours": "Working hours: 8:00 - 17:30 (Mon-Fri)",
+        "parking": "Parking: Free for customers"
+      },
+      "phone": {
+        "title": "Quick Contact",
+        "description": "Call or text us",
+        "hotline": "Hotline: +84 123 456 789",
+        "email": "Email: hello@epsilon.tech",
+        "social": "Zalo/WhatsApp: +84 987 654 321"
+      },
+      "support": {
+        "title": "Technical Support",
+        "description": "24/7 support for customers",
+        "email": "Support: support@epsilon.tech",
+        "emergency": "Emergency: +84 911 111 111",
+        "remote": "Remote Support: TeamViewer/AnyDesk"
+      },
+      "social": {
+        "title": "Social Media",
+        "description": "Connect with us",
+        "linkedin": "LinkedIn: Epsilon Technology",
+        "facebook": "Facebook: @EpsilonTech",
+        "github": "GitHub: @epsilon-solutions"
+      }
+    },
+    "services": {
+      "web": "Web Development",
+      "mobile": "Mobile App Development",
+      "cloud": "Cloud Solutions",
+      "ai": "AI & Machine Learning",
+      "ecommerce": "E-commerce Platform",
+      "consulting": "Technology Consulting",
+      "devops": "DevOps & Infrastructure",
+      "design": "UI/UX Design",
+      "other": "Other"
+    },
+    "budget": {
+      "under50": "Under $20K",
+      "50to100": "$20K - $40K",
+      "100to300": "$40K - $120K",
+      "300to500": "$120K - $200K",
+      "over500": "Over $200K",
+      "undecided": "Undecided"
+    }
+  },
+  "projects": {
+    "title": "Project Portfolio",
+    "subtitle": "Project Categories",
+    "description": "Explore the breakthrough projects we have implemented, from web applications to AI solutions and mobile apps.",
+    "pageTitle": "Project Portfolio",
+    "pageDescription": "Explore the breakthrough projects we have implemented, from web applications to AI solutions and mobile apps.",
+    "categoriesTitle": "Project Categories",
+    "categories": {
+      "all": "All",
+      "web": "Web Development",
+      "mobile": "Mobile Apps",
+      "ecommerce": "E-commerce",
+      "ai": "AI/ML",
+      "cloud": "Cloud Solutions"
+    },
+    "stats": {
+      "completed": "500+ Completed Projects",
+      "clients": "200+ Happy Clients",
+      "experience": "8+ Years Experience"
+    },
+    "completedProjects": "Completed Projects",
+    "happyClients": "Happy Clients",
+    "yearsExperience": "Years Experience",
+    "viewDetails": "Details",
+    "viewDemo": "Demo",
+    "noProjects": "No projects found in this category",
+    "haveProject": "Have a project in mind?",
+    "projectDescription": "Let us turn your ideas into reality. Contact us for consultation and detailed quotes.",
+    "startProject": "Start Project",
+    "downloadBrochure": "Download Brochure"
+  },
+  "footer": {
+    "company": "Epsilon Technology Solutions",
+    "description": "Trusted technology partner for modern businesses",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contactInfo": "Contact Information",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 Epsilon Technology Solutions. All rights reserved."
+  },
+  "errors": {
+    "403": {
+      "title": "403 Forbidden",
+      "message": "You don't have permission to access this page",
+      "description": "Sorry, you are not allowed to access this page. Please contact the administrator if you think this is an error."
+    },
+    "404": {
+      "title": "404 - Page Not Found",
+      "message": "The page you are looking for does not exist",
+      "description": "The page you are looking for might have been removed, renamed, or is temporarily unavailable."
+    },
+    "500": {
+      "title": "500 - Server Error",
+      "message": "Internal server error occurred",
+      "description": "We are experiencing technical difficulties. Please try again in a few minutes."
+    },
+    "goHome": "Go Home",
+    "tryAgain": "Try Again"
+  },
+  "portfolio": {
+    "loading": {
+      "messages": [
+        "Initializing system...",
+        "Loading modules...",
+        "Connecting database...",
+        "Configuring environment...",
+        "Ready!"
+      ]
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "experience": "Experience",
+      "contact": "Contact"
+    },
+    "stats": {
+      "uptime": "Uptime",
+      "performance": "Performance",
+      "security": "Security",
+      "response": "Response Time"
+    },
+    "terminal": {
+      "welcome": "Welcome to Epsilon Terminal v2.0",
+      "help_command": "Type 'help' to see available commands",
+      "commands": {
+        "help": "Show available commands",
+        "clear": "Clear terminal screen",
+        "about": "Show information about Epsilon",
+        "skills": "Show skills and technologies",
+        "contact": "Show contact information",
+        "projects": "Show project list",
+        "status": "Show system status"
+      },
+      "responses": {
+        "about": "Epsilon Technology Solutions\\nFounded: 2016\\nExpertise: Full-stack Development, AI/ML, Cloud Solutions\\nTeam: 25+ experts\\nClients: 200+ businesses",
+        "skills": "Core Technologies:\\n• Frontend: React, Next.js, TypeScript\\n• Backend: Node.js, Python, Java\\n• Database: PostgreSQL, MongoDB, Redis\\n• Cloud: AWS, Azure, Google Cloud\\n• AI/ML: TensorFlow, PyTorch",
+        "contact": "Contact Information:\\nEmail: hello@epsilon.tech\\nPhone: +84 123 456 789\\nAddress: 123 ABC Street, District 9, HCMC\\nWebsite: https://epsilon.tech",
+        "projects": "Featured Projects:\\n• EcoMart - E-commerce Platform (2024)\\n• SmartHealth - Healthcare App (2023)\\n• CloudOps - DevOps Platform (2023)\\n• AI Vision - Computer Vision (2022)",
+        "status": "System Status:\\n✓ Server: Online\\n✓ Database: Connected\\n✓ API: Responsive\\n✓ Security: Active",
+        "command_not_found": "Command not found:"
+      }
+    }
+  }
+}
